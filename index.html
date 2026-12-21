@@ -8,14 +8,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* TWO BACKGROUNDS ONLY: --navy (dark) and --paper (light), alternated per section */
-:root{--navy:#14306e;--paper:#fbf1e4;--sky:#f9c74f;--ink:#14306e}
+:root{--navy:#0b1230;--paper:#f2f6ff;--sky:#38bdf8;--ink:#0b1230}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Inter,system-ui,sans-serif;line-height:1.6;background:var(--paper);color:var(--ink)}
 h1,h2,h3,h4{font-family:Sora,Inter,sans-serif;line-height:1.2}
 a{color:inherit;text-decoration:none}
-.dark{background:var(--navy);color:var(--paper);--accent:#f9c74f;--line:rgba(251,241,228,.22);--btn:var(--paper);--btntxt:var(--navy)}
-.light{background:var(--paper);color:var(--ink);--accent:#a61e22;--line:rgba(20,48,110,.2);--btn:var(--navy);--btntxt:var(--paper)}
+.dark{background:var(--navy);color:var(--paper);--accent:#38bdf8;--line:rgba(242,246,255,.22);--btn:var(--paper);--btntxt:var(--navy)}
+.light{background:var(--paper);color:var(--ink);--accent:#1d4ed8;--line:rgba(11,18,48,.2);--btn:var(--navy);--btntxt:var(--paper)}
 section,footer{padding:84px 6vw;position:relative;overflow:hidden}
 .wrap{max-width:1100px;margin:auto}
 .center{text-align:center}
@@ -23,15 +23,15 @@ h2{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:14px;font-weight:800}
 .lead{max-width:62ch;opacity:.9;margin:0 auto 40px}
 .accent{color:var(--accent)}
 /* header */
-header{position:sticky;top:0;z-index:50;background:var(--navy);color:var(--paper);display:flex;align-items:center;justify-content:space-between;padding:14px 6vw;border-bottom:1px solid rgba(251,241,228,.15)}
+header{position:sticky;top:0;z-index:50;background:var(--navy);color:var(--paper);display:flex;align-items:center;justify-content:space-between;padding:14px 6vw;border-bottom:1px solid rgba(242,246,255,.15)}
 .logo{display:flex;align-items:center;gap:10px;font-family:Sora;font-weight:600}
-.logo b{border:2px solid #f9c74f;color:#f9c74f;border-radius:8px;padding:2px 8px;transition:transform .4s}
+.logo b{border:2px solid #38bdf8;color:#38bdf8;border-radius:8px;padding:2px 8px;transition:transform .4s}
 .logo:hover b{transform:rotate(-6deg) scale(1.08)}
 nav{display:flex;gap:26px;align-items:center}
 nav a{position:relative;font-weight:500}
-nav a:not(.pill)::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:#f9c74f;transition:width .3s}
+nav a:not(.pill)::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:#38bdf8;transition:width .3s}
 nav a:not(.pill):hover::after{width:100%}
-.pill{border:1.5px solid #f9c74f;color:#f9c74f;padding:6px 16px;border-radius:99px;transition:.3s}
+.pill{border:1.5px solid #38bdf8;color:#38bdf8;padding:6px 16px;border-radius:99px;transition:.3s}
 .pill:hover{background:var(--paper);color:var(--navy);border-color:var(--paper)}
 #burger{display:none;background:none;border:0;color:var(--paper);font-size:1.6rem;cursor:pointer}
 /* buttons */
@@ -127,13 +127,31 @@ footer li a:hover{color:var(--accent);transform:translateX(5px)}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 
-/* minimal motion: only colour/border fades on hover */
-.orb{display:none}
-.hero .wrap,.badge,.float,.avatar::after{animation:none}
-.rv{opacity:1;transform:none;transition:none}
-.card:hover,.stat:hover,.btn:hover,.cl a:hover,footer li a:hover,.logo:hover b{transform:none}
-.card:hover{box-shadow:none}
-html{scroll-behavior:auto}
+/* design language inspired by the Python + AI landing page */
+.dark::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--line) 1.2px,transparent 1.2px);background-size:30px 30px;opacity:.6;pointer-events:none}
+.dark>.wrap{position:relative}
+.hero{text-align:left}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;animation:none}
+.hero p{margin:0}
+.hero h1{font-size:clamp(2.4rem,5.6vw,4.2rem)}
+.hero h3{padding-left:14px;border-left:4px solid var(--accent)}
+.htxt{animation:rise 1s both}
+.code{border:1.5px solid var(--line);border-radius:18px;padding:20px 22px 26px;max-width:460px;width:100%;justify-self:center;box-shadow:0 30px 60px -30px #000}
+.dots{display:flex;gap:7px;margin-bottom:22px}
+.dots i{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--accent)}
+.ln{height:10px;border-radius:6px;margin:0 0 14px var(--in,0);width:var(--w);background:var(--paper);opacity:.3;transform-origin:left;animation:type .8s var(--d) both}
+.ln.a{background:var(--accent);opacity:.9}
+@keyframes type{from{transform:scaleX(0)}}
+.cur{width:12px;height:22px;background:var(--accent);animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.center h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:var(--accent);margin:14px auto 0}
+.card{border-top:4px solid var(--accent);border-radius:20px}
+.card:hover{transform:translateY(-5px)}
+.stat{border-radius:20px;border-top:4px solid var(--accent)}
+.tag{border:1.5px solid var(--accent);border-radius:99px;padding:2px 14px;font-size:.9rem}
+.avatar{border-radius:26px}.avatar::after{border-radius:34px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;gap:36px}}
+@media(prefers-reduced-motion:reduce){.ln{transform:none}}
 </style>
 </head>
 <body>
@@ -155,9 +173,22 @@ html{scroll-behavior:auto}
 <section class="dark hero">
  
  <div class="wrap">
+  <div class="htxt">
   <h1>Speed16 AI Academy</h1>
   <h3>India. USA. Canada. Europe.</h3>
   <p>Interactive Live Online Training and Self Study Materials for School-College Students, IT Aspirants &amp; Working IT Professionals.</p>
+  </div>
+  <div class="code" aria-hidden="true">
+   <div class="dots"><i></i><i></i><i></i></div>
+   <div class="ln" style="--w:46%;--d:.3s"></div>
+   <div class="ln a" style="--w:70%;--d:.6s;--in:22px"></div>
+   <div class="ln" style="--w:58%;--d:.9s;--in:22px"></div>
+   <div class="ln a" style="--w:34%;--d:1.2s;--in:44px"></div>
+   <div class="ln" style="--w:64%;--d:1.5s;--in:44px"></div>
+   <div class="ln a" style="--w:40%;--d:1.8s;--in:22px"></div>
+   <div class="ln" style="--w:28%;--d:2.1s"></div>
+   <div class="cur"></div>
+  </div>
  </div>
 </section>
 
@@ -166,10 +197,10 @@ html{scroll-behavior:auto}
  <div class="wrap rv">
   <h2>🚀 Our Impact in Numbers</h2>
   <div class="stats">
-   <div class="stat"><strong>2000+</strong>Happy Students</div>
-   <div class="stat"><strong>10+</strong>Courses</div>
-   <div class="stat"><strong>15+</strong>Yrs of Experience</div>
-   <div class="stat"><strong>4</strong>Countries</div>
+   <div class="stat"><strong data-to="2000" data-suf="+">0</strong>Happy Students</div>
+   <div class="stat"><strong data-to="10" data-suf="+">0</strong>Courses</div>
+   <div class="stat"><strong data-to="15" data-suf="+">0</strong>Yrs of Experience</div>
+   <div class="stat"><strong data-to="4">0</strong>Countries</div>
   </div>
  </div>
 </section>
@@ -339,7 +370,7 @@ html{scroll-behavior:auto}
    <div><h4>Company</h4><ul>
     <li><a href="https://www.speed16.com/policy">Privacy Policy</a></li><li><a href="https://www.speed16.com/policy#tnc">Terms &amp; Conditions</a></li><li><a href="https://www.speed16.com/policy#refund">Refund Policy</a></li></ul></div>
   </div>
-  <p class="copy">© 2027 <a href="https://www.speed16.com">Speed16 AI Academy</a> (Chaitanya Patil). All Rights Reserved.</p>
+  <p class="copy">© 2026 <a href="https://www.speed16.com">Speed16 AI Academy</a> (Chaitanya Patil). All Rights Reserved.</p>
  </div>
 </footer>
 
@@ -350,6 +381,12 @@ html{scroll-behavior:auto}
 const nav=document.getElementById('nav');
 document.getElementById('burger').onclick=()=>nav.classList.toggle('open');
 nav.querySelectorAll('a').forEach(a=>a.onclick=()=>nav.classList.remove('open'));
+// scroll reveal + counters
+const count=el=>{const to=+el.dataset.to,suf=el.dataset.suf||'';let n=0;const step=Math.max(1,Math.ceil(to/60));
+ const t=setInterval(()=>{n=Math.min(to,n+step);el.textContent=n+(n===to?suf:'');if(n===to)clearInterval(t)},25)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');
+ e.target.querySelectorAll('[data-to]').forEach(count);io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 // demo form -> WhatsApp
 document.getElementById('demo').addEventListener('submit',e=>{
  e.preventDefault();
