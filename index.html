@@ -152,6 +152,22 @@ footer li a:hover{color:var(--accent);transform:translateX(5px)}
 .avatar{border-radius:26px}.avatar::after{border-radius:34px}
 @media(max-width:820px){.hero .wrap{grid-template-columns:1fr;gap:36px}}
 @media(prefers-reduced-motion:reduce){.ln{transform:none}}
+
+/* typed Python program in hero */
+.code pre{font:500 .92rem/1.75 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;min-height:12.6em;overflow-x:auto;white-space:pre;margin:0}
+.code .c{opacity:.55}.code .k{color:var(--accent);font-weight:700}.code .s{color:var(--paper);filter:brightness(1.05)}
+.code .o{color:var(--accent)}
+.code .caret{display:inline-block;width:.6em;height:1.1em;vertical-align:text-bottom;background:var(--accent);animation:blink 1s steps(2) infinite}
+.hero .wrap>*{min-width:0}
+/* mobile fixes: demo form fully visible, one column of subjects */
+.contact>*{min-width:0}
+form{width:100%}
+.chk{grid-template-columns:1fr}
+@media(max-width:820px){
+ .contact{grid-template-columns:minmax(0,1fr)}
+ form{padding:22px 18px}
+ .code pre{font-size:.7rem}
+}
 </style>
 </head>
 <body>
@@ -178,16 +194,9 @@ footer li a:hover{color:var(--accent);transform:translateX(5px)}
   <h3>India. USA. Canada. Europe.</h3>
   <p>Interactive Live Online Training and Self Study Materials for School-College Students, IT Aspirants &amp; Working IT Professionals.</p>
   </div>
-  <div class="code" aria-hidden="true">
-   <div class="dots"><i></i><i></i><i></i></div>
-   <div class="ln" style="--w:46%;--d:.3s"></div>
-   <div class="ln a" style="--w:70%;--d:.6s;--in:22px"></div>
-   <div class="ln" style="--w:58%;--d:.9s;--in:22px"></div>
-   <div class="ln a" style="--w:34%;--d:1.2s;--in:44px"></div>
-   <div class="ln" style="--w:64%;--d:1.5s;--in:44px"></div>
-   <div class="ln a" style="--w:40%;--d:1.8s;--in:22px"></div>
-   <div class="ln" style="--w:28%;--d:2.1s"></div>
-   <div class="cur"></div>
+  <div class="code">
+   <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+   <pre id="py" role="img" aria-label="Python program that adds two numbers"></pre>
   </div>
  </div>
 </section>
@@ -330,9 +339,7 @@ footer li a:hover{color:var(--accent);transform:translateX(5px)}
       <label><input type="checkbox" name="c" value="Robotics"> Robotics</label>
       <label><input type="checkbox" name="c" value="AP-CSP"> AP-CSP</label>
       <label><input type="checkbox" name="c" value="AP-CSA"> AP-CSA</label>
-      <label><input type="checkbox" name="c" value="Vedic Maths (FREE)"> Vedic Maths (FREE)</label>
-      <label><input type="checkbox" name="c" value="Rubik Cube (FREE)"> Rubik Cube (FREE)</label>
-      <label><input type="checkbox" name="c" value="Indian Culture (FREE)"> Indian Culture (FREE)</label>
+      <label><input type="checkbox" name="c" value="Vedic Maths"> Vedic Maths</label>
       <label><input type="checkbox" name="c" value="Python+ML+AgenticAI (Age: 18 to 60)"> Python+ML+AgenticAI (Age: 18 to 60)</label>
       <label><input type="checkbox" name="c" value="AWS+DevOps"> AWS+DevOps</label>
       <label><input type="checkbox" name="c" value="PowerBI"> PowerBI</label>
@@ -397,6 +404,21 @@ document.getElementById('demo').addEventListener('submit',e=>{
  const m=`Hi, I'd like to book a free demo.%0AName: ${encodeURIComponent(fn.value)}%0AWhatsApp: ${encodeURIComponent(fp.value)}%0AEmail: ${encodeURIComponent(fe.value)}%0ACourses: ${encodeURIComponent(c.join(', '))}%0AMessage: ${encodeURIComponent(fm.value)}`;
  window.open('https://wa.me/919764058654/?text='+m,'_blank');
 });
+
+// hero: type the "addition of two numbers" program
+(()=>{const el=document.getElementById('py');
+const src='# Addition of two numbers\na = int(input("Enter first number: "))\nb = int(input("Enter second number: "))\nprint("Sum =", a + b)';
+const out='\n\n>>> Enter first number: 12\n>>> Enter second number: 8\nSum = 20';
+const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const hl=t=>esc(t).replace(/(#.*)|("[^"\n]*"?)|\b(int|input|print)\b/g,(m,c,st,k)=>c?`<span class="c">${c}</span>`:st?`<span class="s">${st}</span>`:`<span class="k">${k}</span>`);
+const caret='<span class="caret"></span>';
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){el.innerHTML=hl(src)+'<span class="o">'+esc(out)+'</span>';return}
+let i=0,j=0;
+(function type(){
+ if(i<=src.length){el.innerHTML=hl(src.slice(0,i))+caret;i++;setTimeout(type,i%7?35:90);return}
+ if(j<=out.length){el.innerHTML=hl(src)+'<span class="o">'+esc(out.slice(0,j))+'</span>'+caret;j++;setTimeout(type,j<3?500:28)}
+})();
+})();
 </script>
 </body>
 </html>
