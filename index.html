@@ -4,421 +4,136 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Speed16 AI Academy | Python, AI, Java, Robotics, Vedic Maths, APCSP, APCSA, AWS, DevOps, PowerBI, Data Science</title>
-<meta name="description" content="Speed16 AI Academy – Learn Python, AI, AWS, Java & Robotics with Live Training by Prof. Chaitanya Patil. 2000+ Students | 12+ Years Experience | NRI & India Batches.">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="description" content="Speed16 AI Academy: Learn Python, AI, AWS, Java and Robotics with live training by Prof. Chaitanya Patil. 2000+ students, 12+ years experience, NRI and India batches.">
 <style>
-/* TWO BACKGROUNDS ONLY: --navy (dark) and --paper (light), alternated per section */
-:root{--navy:#0b1230;--paper:#f2f6ff;--sky:#38bdf8;--ink:#0b1230}
+:root{--bg:#eef7f5;--alt:#dcefeb;--card:#fff;--ink:#10233f;--teal:#0b6b66;--deep:#062f33;--gold:#ffb627}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;line-height:1.6;background:var(--paper);color:var(--ink)}
-h1,h2,h3,h4{font-family:Sora,Inter,sans-serif;line-height:1.2}
-a{color:inherit;text-decoration:none}
-.dark{background:var(--navy);color:var(--paper);--accent:#38bdf8;--line:rgba(242,246,255,.22);--btn:var(--paper);--btntxt:var(--navy)}
-.light{background:var(--paper);color:var(--ink);--accent:#1d4ed8;--line:rgba(11,18,48,.2);--btn:var(--navy);--btntxt:var(--paper)}
-section,footer{padding:84px 6vw;position:relative;overflow:hidden}
-.wrap{max-width:1100px;margin:auto}
-.center{text-align:center}
-h2{font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:14px;font-weight:800}
-.lead{max-width:62ch;opacity:.9;margin:0 auto 40px}
-.accent{color:var(--accent)}
-/* header */
-header{position:sticky;top:0;z-index:50;background:var(--navy);color:var(--paper);display:flex;align-items:center;justify-content:space-between;padding:14px 6vw;border-bottom:1px solid rgba(242,246,255,.15)}
-.logo{display:flex;align-items:center;gap:10px;font-family:Sora;font-weight:600}
-.logo b{border:2px solid #38bdf8;color:#38bdf8;border-radius:8px;padding:2px 8px;transition:transform .4s}
-.logo:hover b{transform:rotate(-6deg) scale(1.08)}
-nav{display:flex;gap:26px;align-items:center}
-nav a{position:relative;font-weight:500}
-nav a:not(.pill)::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:#38bdf8;transition:width .3s}
-nav a:not(.pill):hover::after{width:100%}
-.pill{border:1.5px solid #38bdf8;color:#38bdf8;padding:6px 16px;border-radius:99px;transition:.3s}
-.pill:hover{background:var(--paper);color:var(--navy);border-color:var(--paper)}
-#burger{display:none;background:none;border:0;color:var(--paper);font-size:1.6rem;cursor:pointer}
-/* buttons */
-.btn{display:inline-block;background:var(--btn);color:var(--btntxt);padding:11px 24px;border-radius:99px;font-weight:600;border:2px solid var(--btn);transition:transform .25s,background .25s,color .25s;cursor:pointer;font-family:inherit;font-size:1rem}
-.btn:hover{transform:translateY(-3px);background:transparent;color:inherit}
-.btn.ghost{background:transparent;color:inherit;border-color:var(--line)}
-.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
-/* hero */
-.hero{min-height:84vh;display:flex;align-items:center;text-align:center}
-.hero h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:800;letter-spacing:-.02em}
-.hero h3{color:var(--accent);margin:10px 0 20px;font-weight:600;font-size:clamp(1.1rem,2.4vw,1.6rem)}
-.hero p{max-width:60ch;margin:0 auto}
-.orb{position:absolute;border-radius:50%;border:1.5px solid var(--line);animation:float 14s ease-in-out infinite;pointer-events:none}
-.o1{width:420px;height:420px;right:-120px;top:-100px}
-.o2{width:240px;height:240px;left:-80px;bottom:40px;animation-delay:-5s}
-.o3{width:90px;height:90px;left:18%;top:18%;border-color:var(--accent);animation-duration:9s}
-@keyframes float{50%{transform:translate(0,-26px) rotate(8deg)}}
-.hero .wrap{animation:rise 1s both}
-@keyframes rise{from{opacity:0;transform:translateY(24px)}}
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:22px;margin-top:34px}
-.stat{border:1.5px solid var(--line);border-radius:18px;padding:28px 12px;transition:.3s}
-.stat:hover{border-color:var(--accent);transform:translateY(-6px)}
-.stat strong{display:block;font:800 2.6rem Sora;color:var(--accent)}
-/* mentor */
-.mentor{display:flex;gap:44px;align-items:center;justify-content:center;flex-wrap:wrap}
-.avatar{width:190px;height:190px;border-radius:50%;display:grid;place-items:center;font:800 3.4rem Sora;color:var(--accent);border:3px solid var(--accent);position:relative}
-.avatar::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:1.5px dashed var(--line);animation:spin 22s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-.mentor h4{font-weight:600;opacity:.8}
-.mentor h3{font-size:2rem;margin:4px 0}
-.tags{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 22px}
-.tags span{border:1.5px solid var(--line);border-radius:99px;padding:3px 14px;font-size:.92rem}
-/* cards */
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;text-align:left}
-.card{border:1.5px solid var(--line);border-radius:18px;padding:26px;position:relative;display:flex;flex-direction:column;gap:10px;transition:transform .3s,border-color .3s,box-shadow .3s}
-.card:hover{transform:translateY(-8px);border-color:var(--accent);box-shadow:0 18px 40px -22px var(--accent)}
-.card h4{font-size:1.2rem}
-.badge{position:absolute;top:14px;right:14px;font-size:.78rem;font-weight:700;color:var(--accent);border:1.5px solid var(--accent);border-radius:99px;padding:1px 10px;animation:pulse 2s infinite}
-@keyframes pulse{50%{opacity:.45}}
-.price{font:800 1.7rem Sora;color:var(--accent)}
-.price s{font:400 1rem Inter;opacity:.6;margin-left:8px;color:inherit}
-.meta{opacity:.85;font-size:.95rem}
-.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
-.card .btn{padding:8px 18px;font-size:.92rem}
-.sub{margin:56px 0 8px;font-size:1.6rem}
-.pad{margin-bottom:28px}
-.tag{display:inline-block;color:var(--accent);font-weight:600;margin-bottom:8px}
-.rate{color:var(--accent);font-weight:600}
-.social{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:8px}
-/* reviews */
-.quote{font:800 3.4rem/1 Sora;color:var(--accent)}
-.stars{color:var(--accent);letter-spacing:2px}
-.who{display:flex;align-items:center;gap:12px;margin-top:auto}
-.who i{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--accent);color:var(--accent);display:grid;place-items:center;font:700 .95rem Sora;font-style:italic}
-.who small{display:block;opacity:.8}
-/* contact */
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:44px;text-align:left}
-.cl{display:flex;flex-direction:column;gap:12px;margin-top:20px}
-.cl a{border:1.5px solid var(--line);border-radius:14px;padding:12px 18px;transition:.3s;display:block}
-.cl a:hover{border-color:var(--accent);transform:translateX(8px)}
-.cl small{display:block;opacity:.75}
-form{border:1.5px solid var(--line);border-radius:20px;padding:30px;display:flex;flex-direction:column;gap:14px}
-form h3{margin-bottom:0}
-label{font-weight:600;font-size:.95rem}
-input[type=text],input[type=tel],input[type=email],textarea{width:100%;padding:11px 14px;margin-top:5px;background:transparent;color:inherit;border:1.5px solid var(--line);border-radius:10px;font:inherit;transition:border-color .25s,box-shadow .25s}
-input:focus,textarea:focus{outline:0;border-color:var(--accent);box-shadow:0 0 0 3px var(--line)}
-.chk{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
-.chk label{font-weight:400;border:1.5px solid var(--line);border-radius:10px;padding:7px 10px;cursor:pointer;display:flex;gap:8px;align-items:center;transition:.2s}
-.chk label:hover{border-color:var(--accent)}
-.chk input{accent-color:var(--accent)}
-.err{color:var(--accent);font-weight:600;display:none}
-/* footer */
-footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
-footer h4{margin-bottom:12px}
-footer li{list-style:none;margin:6px 0}
-footer li a{transition:.2s;display:inline-block}
-footer li a:hover{color:var(--accent);transform:translateX(5px)}
-.copy{border-top:1px solid var(--line);margin-top:38px;padding-top:20px;text-align:center;font-size:.92rem}
-.copy a{font-weight:600;color:var(--accent)}
-.float{position:fixed;right:20px;bottom:20px;z-index:60;background:var(--paper);color:var(--navy);border:2px solid var(--navy);box-shadow:0 0 0 2px var(--paper);padding:12px 22px;border-radius:99px;font-weight:700;animation:bob 2.6s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-7px)}}
-/* reveal */
-.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
-.rv.in{opacity:1;transform:none}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-@media(max-width:820px){
- #burger{display:block}
- nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy);flex-direction:column;padding:20px;gap:16px}
- nav.open{display:flex}
- .contact{grid-template-columns:1fr}
- footer .cols{grid-template-columns:1fr 1fr}
-}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-
-/* design language inspired by the Python + AI landing page */
-.dark::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--line) 1.2px,transparent 1.2px);background-size:30px 30px;opacity:.6;pointer-events:none}
-.dark>.wrap{position:relative}
-.hero{text-align:left}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;animation:none}
-.hero p{margin:0}
-.hero h1{font-size:clamp(2.4rem,5.6vw,4.2rem)}
-.hero h3{padding-left:14px;border-left:4px solid var(--accent)}
-.htxt{animation:rise 1s both}
-.code{border:1.5px solid var(--line);border-radius:18px;padding:20px 22px 26px;max-width:460px;width:100%;justify-self:center;box-shadow:0 30px 60px -30px #000}
-.dots{display:flex;gap:7px;margin-bottom:22px}
-.dots i{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--accent)}
-.ln{height:10px;border-radius:6px;margin:0 0 14px var(--in,0);width:var(--w);background:var(--paper);opacity:.3;transform-origin:left;animation:type .8s var(--d) both}
-.ln.a{background:var(--accent);opacity:.9}
-@keyframes type{from{transform:scaleX(0)}}
-.cur{width:12px;height:22px;background:var(--accent);animation:blink 1s steps(2) infinite}
-@keyframes blink{50%{opacity:0}}
-.center h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:var(--accent);margin:14px auto 0}
-.card{border-top:4px solid var(--accent);border-radius:20px}
-.card:hover{transform:translateY(-5px)}
-.stat{border-radius:20px;border-top:4px solid var(--accent)}
-.tag{border:1.5px solid var(--accent);border-radius:99px;padding:2px 14px;font-size:.9rem}
-.avatar{border-radius:26px}.avatar::after{border-radius:34px}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;gap:36px}}
-@media(prefers-reduced-motion:reduce){.ln{transform:none}}
-
-/* typed Python program in hero */
-.code pre{font:500 .92rem/1.75 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;min-height:12.6em;overflow-x:auto;white-space:pre;margin:0}
-.code .c{opacity:.55}.code .k{color:var(--accent);font-weight:700}.code .s{color:var(--paper);filter:brightness(1.05)}
-.code .o{color:var(--accent)}
-.code .caret{display:inline-block;width:.6em;height:1.1em;vertical-align:text-bottom;background:var(--accent);animation:blink 1s steps(2) infinite}
-.hero .wrap>*{min-width:0}
-/* mobile fixes: demo form fully visible, one column of subjects */
-.contact>*{min-width:0}
-form{width:100%}
-.chk{grid-template-columns:1fr}
-@media(max-width:820px){
- .contact{grid-template-columns:minmax(0,1fr)}
- form{padding:22px 18px}
- .code pre{font-size:.7rem}
-}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,"Segoe UI",sans-serif}
+a{color:var(--teal);font-weight:600;text-decoration:none}
+a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#bar{position:fixed;top:0;left:0;height:4px;background:var(--gold);width:0;z-index:20}
+nav{position:sticky;top:0;z-index:10;background:var(--deep);padding:14px 5%;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+nav a{color:#fff;font-size:.92rem}nav b{margin-right:auto;color:var(--gold);font-size:1.15rem}
+section,header{padding:64px 5%}
+h1{font-size:clamp(2.2rem,7vw,4.4rem);line-height:1.1}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:24px;line-height:1.25}
+header{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--deep),var(--teal));color:#fff;text-align:center;padding-block:100px}
+header canvas{position:absolute;inset:0;width:100%;height:100%}
+header>div{position:relative}
+#type{color:var(--gold);font-size:1.4rem;min-height:2.3rem;margin:12px 0}
+.btn{display:inline-block;background:var(--gold);color:var(--deep);padding:12px 24px;border:0;border-radius:40px;font:700 1rem system-ui;margin:8px 4px;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:scale(1.07)}
+.marquee{overflow:hidden;white-space:nowrap;background:var(--gold);color:var(--deep);padding:10px 0;font-weight:700}
+.marquee div{display:inline-block;animation:slide 25s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:20px}
+.card{background:var(--card);border-radius:18px;padding:24px;border-top:5px solid var(--teal);transition:transform .15s,box-shadow .2s}
+.card:hover{box-shadow:0 18px 40px #0b6b6640}
+.card a{display:inline-block;margin:8px 12px 0 0}
+.tag{background:var(--gold);border-radius:20px;padding:2px 10px;font-size:.75rem;font-weight:700}
+.stats{text-align:center}.stats b{display:block;font-size:2.8rem;color:var(--teal)}
+.alt{background:var(--alt)}
+#offer{margin:40px 5%;border-radius:28px;background:var(--deep);color:#fff;display:flex;flex-wrap:wrap;gap:32px;justify-content:center;align-items:center;position:relative;overflow:hidden}
+#offer::after{content:"";position:absolute;top:0;bottom:0;width:90px;left:-30%;background:#ffffff24;transform:skewX(-20deg);animation:shine 4s infinite;pointer-events:none}
+@keyframes shine{60%,100%{left:130%}}
+.burst{width:190px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;position:relative}
+.burst::before{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(var(--gold) 0 10deg,#ff7a45 10deg 20deg);animation:spin 14s linear infinite}
+.burst span{position:relative;background:var(--deep);border-radius:50%;width:150px;height:150px;display:grid;place-content:center;text-align:center;font-size:2.6rem;font-weight:800;line-height:1}
+@keyframes spin{to{transform:rotate(1turn)}}
+input,select,textarea{width:100%;padding:12px;margin:6px 0;border:1px solid #9bbfba;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+footer{background:var(--deep);color:#fff;padding:40px 5%}footer a{color:var(--gold);margin-right:16px;display:inline-block}
+.float{position:fixed;right:16px;bottom:16px;z-index:15;box-shadow:0 0 0 0 #ffb627;animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 16px #ffb62700}100%{box-shadow:0 0 0 0 #ffb62700}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+<div id="bar"></div>
+<nav><b>Speed16 AI Academy</b>
+<a href="#courses-nri">Courses</a><a href="#resources">Resources</a><a href="#testimonials">Reviews</a><a href="#contact">Contact</a><a href="https://portal.speed16.com/s/authenticate">Portal Login</a><a href="https://wa.me/919764058654/?text=Hi">Free Demo</a></nav>
 
-<header>
- <a class="logo" href="#"><b>S16</b> Speed16 AI Academy</a>
- <button id="burger" aria-label="Menu">☰</button>
- <nav id="nav">
-  <a href="#courses-nri">Courses</a>
-  <a href="#resources">Resources</a>
-  <a href="#testimonials">Reviews</a>
-  <a href="#contact">Contact</a>
-  <a href="https://portal.speed16.com/s/authenticate">Portal Login</a>
-  <a class="pill" href="https://wa.me/919764058654/?text=Hi">Free Demo</a>
- </nav>
-</header>
+<header><canvas id="net" aria-hidden="true"></canvas><div>
+<h1>Speed16 AI Academy</h1>
+<p>India. USA. Canada. Europe.</p>
+<p id="type">Python + AI</p>
+<p>Interactive Live Online Training and Self Study Materials for School-College Students, IT Aspirants &amp; Working IT Professionals.</p>
+<a class="btn" href="#offer">Get 25% off</a><a class="btn" href="#contact">Book a free demo</a>
+</div></header>
+<div class="marquee" aria-hidden="true"><div id="mq"></div></div>
 
-<!-- 1 DARK -->
-<section class="dark hero">
- 
- <div class="wrap">
-  <div class="htxt">
-  <h1>Speed16 AI Academy</h1>
-  <h3>India. USA. Canada. Europe.</h3>
-  <p>Interactive Live Online Training and Self Study Materials for School-College Students, IT Aspirants &amp; Working IT Professionals.</p>
-  </div>
-  <div class="code">
-   <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
-   <pre id="py" role="img" aria-label="Python program that adds two numbers"></pre>
-  </div>
- </div>
-</section>
+<section id="offer"><div class="burst"><span>25%<small style="font-size:1.1rem">OFF</small></span></div>
+<div><h2>Flat 25% off on any course</h2><p>Choose any course and claim your discount on WhatsApp.</p>
+<a class="btn" href="https://wa.me/919764058654/?text=Hi%2C%20I%20want%20to%20claim%20the%2025%25%20off%20offer">Claim 25% off</a></div></section>
 
-<!-- 2 LIGHT -->
-<section class="light center">
- <div class="wrap rv">
-  <h2>🚀 Our Impact in Numbers</h2>
-  <div class="stats">
-   <div class="stat"><strong data-to="2000" data-suf="+">0</strong>Happy Students</div>
-   <div class="stat"><strong data-to="10" data-suf="+">0</strong>Courses</div>
-   <div class="stat"><strong data-to="15" data-suf="+">0</strong>Yrs of Experience</div>
-   <div class="stat"><strong data-to="4">0</strong>Countries</div>
-  </div>
- </div>
-</section>
+<section class="stats"><h2>Our Impact in Numbers</h2><div class="grid">
+<p><b data-n="2000" data-s="+">2000+</b>Happy Students</p><p><b data-n="10">10</b>Live Courses</p><p><b data-n="12" data-s="+">12+</b>Years of Experience</p><p><b data-n="4">4</b>Regions</p></div></section>
 
-<!-- 3 DARK -->
-<section class="dark">
- <div class="wrap mentor rv">
-  <div class="avatar">CP</div>
-  <div>
-   <h4>Meet your Mentor</h4>
-   <h3>Mr. Chaitanya Patil</h3>
-   <p>BE, M.Tech, PhD*</p>
-   <div class="tags"><span>15+ Yrs of Experience</span><span>Expert Author</span><span>AI Expert</span></div>
-   <a class="btn" href="https://wa.me/919764058654/?text=Hi">Whatsapp (+91-97640-58-654)</a>
-  </div>
- </div>
-</section>
+<section class="alt"><h2>Meet your Mentor</h2><div class="card"><h3>Mr. Chaitanya Patil</h3><p>BE, M.Tech, PhD*<br>15+ Years of Experience, Expert Author, AI Expert</p><a href="https://wa.me/919764058654/?text=Hi">WhatsApp +91-97640-58-654</a></div></section>
 
-<!-- 4 LIGHT -->
-<section class="light center" id="courses-nri">
- <div class="wrap">
-  <h2 class="rv">Training for School/College Students</h2>
-  <div class="grid rv" style="margin-top:30px">
-   <div class="card"><span class="badge">HOT</span><h4>Python + AI</h4><p class="meta">⏱ 12 Weeks · 24 Hours · Zoom</p><div class="price">$149<s>$199</s></div><div class="links"><a class="btn" href="https://www.speed16.com/python-and-ai-for-nri-school-students">Learn More →</a></div></div>
-   <div class="card"><h4>Java Programming</h4><p class="meta">⏱ 12 Weeks · 24 Hours · Zoom</p><div class="price">$149<s>$199</s></div><div class="links"><a class="btn" href="https://www.speed16.com/training">Learn More →</a></div></div>
-   <div class="card"><h4>AP-CSP</h4><p class="meta">⏱ Classes till exams · Zoom</p><div class="price">$249<s>$399</s></div><div class="links"><a class="btn" href="https://www.speed16.com/training">Learn More →</a></div></div>
-   <div class="card"><h4>AP-CSA</h4><p class="meta">⏱ Classes till exams · Zoom</p><div class="price">$249<s>$399</s></div><div class="links"><a class="btn" href="https://www.speed16.com/training">Learn More →</a></div></div>
-   <div class="card"><h4>Robotics</h4><p class="meta">⏱ 12 Weeks · 24 Hours · Zoom</p><div class="price">$149<s>$199</s></div><div class="links"><a class="btn" href="https://www.speed16.com/training">Learn More →</a></div></div>
-   <div class="card"><h4>Vedic Speed Maths</h4><p class="meta">⏱ 12 Weeks · 24 Hours · Zoom</p><div class="price">$149<s>$199</s></div><div class="links"><a class="btn" href="https://www.speed16.com/training">Learn More →</a></div></div>
-  </div>
- </div>
-</section>
+<section id="courses-nri"><h2>Training for School/College Students</h2><div class="grid" id="school"></div></section>
+<section class="alt"><h2>Training for IT Aspirants &amp; Working IT Professionals</h2><p style="margin:-12px 0 24px">Industry-grade programs to build a resume-ready portfolio and boost your tech career.</p><div class="grid" id="pro"></div></section>
 
-<!-- 5 DARK -->
-<section class="dark center">
- <div class="wrap">
-  <h2 class="rv">Training for IT Aspirants &amp; Working IT Professionals</h2>
-  <p class="lead rv">Industry-grade programs to build a resume-ready portfolio and boost your tech career.</p>
-  <div class="grid rv">
-   <div class="card"><span class="badge">🔥 HOT</span><h4>Python + ML + Agentic AI</h4><p class="meta">⏱ 7 Weeks · 28 Hours · Zoom</p><div class="price">$149<s>$199</s></div><div class="links"><a class="btn" href="https://www.speed16.com/training">Learn More →</a></div></div>
-   <div class="card"><h4>Data Science</h4><p class="meta">⏱ 20 Weeks · Zoom</p><div class="price">$499<s>$699</s></div><div class="links"><a class="btn" href="https://www.speed16.com/training">Learn More →</a></div></div>
-   <div class="card"><h4>AWS + DevOps</h4><p class="meta">⏱ 12 Weeks · 40 Hours · Zoom</p><div class="price">$249<s>$399</s></div><div class="links"><a class="btn" href="https://www.speed16.com/training">Learn More →</a></div></div>
-   <div class="card"><h4>PowerBI</h4><p class="meta">⏱ 10 Weeks · 30 Hours · Zoom</p><div class="price">$259<s>$299</s></div><div class="links"><a class="btn" href="https://www.speed16.com/training">Learn More →</a></div></div>
-  </div>
- </div>
-</section>
+<section id="resources"><h2>Self-Learning: Printed Books, eBooks and Video Courses</h2>
+<p style="margin-bottom:24px">Can't join live? Learn anytime, anywhere, at your own pace.</p><div class="grid">
+<div class="card"><h3>Python / Vedic Maths @ ₹799 (US$9)</h3><p>eBook + Video Course package. 4.6+ rating, 1000+ students.</p><a href="https://portal.speed16.com/s/store">Academy Portal</a></div>
+<div class="card"><h3>Udemy Video Courses</h3><p>Python Programming and Vedic Maths. 4.7+ rating, 1500+ students.</p><a href="https://www.udemy.com/course/speedmaths/?referralCode=7852F40112045FBAD598">Vedic Maths</a><a href="https://www.udemy.com/course/python_speed16/?referralCode=F12D09D7B7D24B50788A&couponCode=CP261128IN">Python Programming</a></div>
+<div class="card"><h3>Python Programming Book</h3><p>Print and Kindle. 4.5+ rating, 1200+ students.</p><a href="https://amzn.to/3NAcuA7">Amazon India</a><a href="https://link.amazon/B05WV3tut">Amazon USA</a><a href="https://link.amazon/A08nEzFH2">Kindle+ free trial</a></div>
+<div class="card"><h3>Vedic Maths Book</h3><p>Print and Kindle. 4.7+ rating, 5000+ students.</p><a href="https://link.amazon/B0738XlQI">Amazon India</a><a href="https://link.amazon/B00sAA2Q6">Amazon USA</a><a href="https://link.amazon/A08nEzFH2">Kindle+ free trial</a></div></div></section>
 
-<!-- 6 LIGHT -->
-<section class="light center" id="resources">
- <div class="wrap">
-  <div class="rv">
-   <span class="tag">📖 Learn Anywhere</span>
-   <h2>Self-Learning: Printed Books, eBooks and Video Courses</h2>
-   <p class="lead">Can't join live? Explore our Printed Books, eBooks and Video Courses. Learn anytime, anywhere—at your own pace! 🚀</p>
-  </div>
-  <div class="grid rv">
-   <div class="card"><span class="tag">🎁 eBook &amp; Video Course Package</span><h4>Python / Vedic Maths @ ₹799 (US$9)</h4><p class="rate">★★★★½ 4.6+ · 1000+ Students</p><p class="meta">Best value! Get eBook + Video Course — all in one pocket-friendly bundle.</p><div class="links"><a class="btn" href="https://portal.speed16.com/s/store">Academy Portal →</a></div></div>
-   <div class="card"><span class="tag">🎥 Udemy Video Courses</span><h4>Python Programming &amp; Vedic Maths</h4><p class="rate">★★★★½ 4.7+ · 1500+ Students</p><p class="meta">Learn at your own pace with expert-led Udemy video courses packed with practical examples and hands-on learning.</p><div class="links"><a class="btn" href="https://www.udemy.com/course/speedmaths/?referralCode=7852F40112045FBAD598">Vedic Maths →</a><a class="btn" href="https://www.udemy.com/course/python_speed16/?referralCode=F12D09D7B7D24B50788A&amp;couponCode=CP261128IN">Python Programming →</a></div></div>
-   <div class="card"><span class="tag">📗 Books (Print &amp; Kindle)</span><h4>Python Programming</h4><p class="rate">★★★★½ 4.5+ · 1200+ Students</p><p class="meta">Printed and Kindle eBook. Perfect companion for hands-on learners.</p><div class="links"><a class="btn" href="https://amzn.to/3NAcuA7">Amazon India →</a><a class="btn" href="https://link.amazon/B05WV3tut">Amazon USA →</a><a class="btn" href="https://link.amazon/A08nEzFH2">Kindle+ FREE Trial →</a></div></div>
-   <div class="card"><span class="tag">📗 Book (Print &amp; Kindle)</span><h4>Vedic Maths</h4><p class="rate">★★★★½ 4.7+ · 5000+ Students</p><p class="meta">Printed and Kindle eBooks. Perfect companion for hands-on learners.</p><div class="links"><a class="btn" href="https://link.amazon/B0738XlQI">Amazon India →</a><a class="btn" href="https://link.amazon/B00sAA2Q6">Amazon USA →</a><a class="btn" href="https://link.amazon/A08nEzFH2">Kindle+ FREE Trial →</a></div></div>
-  </div>
- </div>
-</section>
+<section class="alt"><h2>Refresh Your Mind with Maths &amp; Coding Quizzes</h2><p>Follow us for weekly quizzes, tips and updates.</p>
+<a class="btn" href="https://www.facebook.com/Speed16Academy">Facebook</a><a class="btn" href="https://www.instagram.com/Speed16Academy">Instagram</a><a class="btn" href="https://x.com/speed16academy">X</a><a class="btn" href="https://www.linkedin.com/company/speed16">LinkedIn</a><a class="btn" href="https://www.youtube.com/speed16academy">YouTube</a><a class="btn" href="https://wa.me/919764058654/?text=Hi">WhatsApp</a></section>
 
-<!-- 7 DARK -->
-<section class="dark center">
- <div class="wrap rv">
-  <span class="tag">📲 Follow Us</span>
-  <h2>Refresh Your Mind with Maths &amp; Coding Quizzes</h2>
-  <p class="lead">Follow us on social media for weekly Maths &amp; Programming quizzes, tips, and updates!</p>
-  <div class="social">
-   <a class="btn ghost" href="https://www.facebook.com/Speed16Academy">Facebook</a>
-   <a class="btn ghost" href="https://www.instagram.com/Speed16Academy">Instagram</a>
-   <a class="btn ghost" href="https://x.com/speed16academy">X (Twitter)</a>
-   <a class="btn ghost" href="https://www.linkedin.com/company/speed16">LinkedIn</a>
-   <a class="btn ghost" href="https://www.youtube.com/speed16academy">YouTube</a>
-   <a class="btn ghost" href="https://api.whatsapp.com/send?phone=919764058654&amp;text=Hi">WhatsApp</a>
-  </div>
- </div>
-</section>
+<section id="testimonials"><h2>Don't Believe Us, Believe Them</h2><div class="grid">
+<div class="card">★★★★★<p>Speed16 AI Academy's curriculum is very structured which made us enroll. Chaitanya Patil's delivery method is excellent. He teaches systematically &amp; step by step. Study materials are outstanding &amp; easy to navigate. I recommend everyone to join this course.</p><b>Sudha (Mahika's Mother)</b><br>Virginia, USA</div>
+<div class="card">★★★★★<p>I liked the way of delivery and the systematic approach. I encouraged many of my colleagues &amp; friends to join. My entire team is learning Python from Prof. Chaitanya Patil. Overall it was a Great Learning Experience.</p><b>Prathiba</b><br>Software Professional, Montreal, Canada</div>
+<div class="card">★★★★★<p>Chaitanya Patil is a wonderful &amp; inspiring teacher. The Python training was an amazing experience. The course material, resources and delivery was 100%. Beautiful People, Amazing Teacher. Value for money. I recommend it to all. DO IT NOW!</p><b>Praneel</b><br>College Student, New Jersey, USA</div>
+<div class="card">★★★★★<p>Loved this course!!! Chaitanya Patil is so knowledgeable, grounded and humble. The training gave me lot of self confidence, information &amp; courage to advance my mathematics &amp; programming skills. Very inspiring and rewarding. You can blindly go ahead &amp; enroll.</p><b>Shivam Pande</b><br>School Student, Pune, India</div></div></section>
 
-<!-- 8 LIGHT -->
-<section class="light center" id="testimonials">
- <div class="wrap">
-  <div class="rv">
-   <span class="tag">💬 Student Reviews</span>
-   <h2>Don't Believe Us — Believe Them</h2>
-   <p class="lead">Real words from real students across the globe who transformed their careers and academics with Speed16 AI Academy.</p>
-  </div>
-  <div class="grid rv">
-   <div class="card"><div class="quote">"</div><div class="stars">★★★★★</div><p>Speed16 AI Academy's curriculum is very structured which made us enroll. Chaitanya Patil's delivery method is excellent. He teaches systematically &amp; step by step. Study materials are outstanding &amp; easy to navigate. I recommend everyone to join this course.</p><div class="who"><i>S</i><div><strong>Sudha (Mahika's Mother)</strong><small>📍 Virginia, USA</small></div></div></div>
-   <div class="card"><div class="quote">"</div><div class="stars">★★★★★</div><p>I liked the way of delivery and the systematic approach. I encouraged many of my colleagues &amp; friends to join. My entire team is learning Python from Prof. Chaitanya Patil. Overall it was a Great Learning Experience.</p><div class="who"><i>P</i><div><strong>Prathiba</strong><small>📍 Software Professional, Montreal, Canada</small></div></div></div>
-   <div class="card"><div class="quote">"</div><div class="stars">★★★★★</div><p>Chaitanya Patil is a wonderful &amp; inspiring teacher. The Python training was an amazing experience. The course material, resources and delivery was 100%. Beautiful People, Amazing Teacher. Value for money. I recommend it to all. DO IT NOW!</p><div class="who"><i>Pr</i><div><strong>Praneel</strong><small>📍 College Student, New Jersey, USA</small></div></div></div>
-   <div class="card"><div class="quote">"</div><div class="stars">★★★★★</div><p>Loved this course!!! Chaitanya Patil is so knowledgeable, grounded and humble. The training gave me lot of self confidence, information &amp; courage to advance my mathematics &amp; programming skills. Very inspiring and rewarding. You can blindly go ahead &amp; enroll.</p><div class="who"><i>Sh</i><div><strong>Shivam Pande</strong><small>📍 School Student, Pune, India</small></div></div></div>
-  </div>
- </div>
-</section>
+<section id="contact" class="alt"><h2>Let's Talk</h2><div class="grid">
+<div class="card"><h3>Mr. Chaitanya Patil</h3><p>Author, Trainer &amp; Director, Speed16 AI Academy. Available for queries, demo bookings and enrollments.</p><p><a href="tel:+919764058654">Call +91-97640-58-654</a><br><a href="https://wa.me/919764058654/?text=Hi">WhatsApp chat</a><br><a href="mailto:info@speed16.com">info@speed16.com</a><br><a href="https://www.speed16.com">www.speed16.com</a></p></div>
+<form class="card" id="demo"><h3>Book a Free Demo</h3>
+<input name="n" placeholder="Your name" aria-label="Your name" required><input name="w" type="tel" placeholder="WhatsApp number" aria-label="WhatsApp number" required><input name="e" type="email" placeholder="Email address" aria-label="Email address" required>
+<label>Interested courses (hold Ctrl or Cmd for several)<select name="c" id="sel" multiple size="6" required></select></label>
+<textarea name="m" placeholder="Message (optional)" aria-label="Message"></textarea><button class="btn">Submit &amp; chat on WhatsApp</button></form></div></section>
 
-<!-- 9 DARK -->
-<section class="dark" id="contact">
- <div class="wrap">
-  <div class="center rv">
-   <span class="tag">📞 Get In Touch</span>
-   <h2>Let's Talk</h2>
-  </div>
-  <div class="contact rv">
-   <div>
-    <h3>Mr. Chaitanya Patil</h3>
-    <p>Author, Trainer &amp; Director @Speed16 AI Academy<br>Available for queries, demo bookings &amp; enrollments.</p>
-    <div class="cl">
-     <a href="tel:+919764058654">📞 Call<small>+91-97640-58-654</small></a>
-     <a href="https://wa.me/919764058654/?text=Hi">💬 WhatsApp (Click to Chat)<small>+91-97640-58-654</small></a>
-     <a href="mailto:info@speed16.com">✉️ Email<small>info@speed16.com</small></a>
-     <a href="https://www.speed16.com">🌐 Website<small>www.speed16.com</small></a>
-    </div>
-   </div>
-   <form id="demo" novalidate>
-    <h3>📋 Book a Free Demo</h3>
-    <p>Fill in your details and we'll reach out to confirm your free session.</p>
-    <label>Your Name<input type="text" id="fn" required></label>
-    <label>WhatsApp Number<input type="tel" id="fp" required></label>
-    <label>Email Address<input type="email" id="fe" required></label>
-    <div><label>Interested Courses *</label>
-     <div class="chk">
-      <label><input type="checkbox" name="c" value="Python + AI (Age: 10 to 18)"> Python + AI (Age: 10 to 18)</label>
-      <label><input type="checkbox" name="c" value="Java"> Java</label>
-      <label><input type="checkbox" name="c" value="Robotics"> Robotics</label>
-      <label><input type="checkbox" name="c" value="AP-CSP"> AP-CSP</label>
-      <label><input type="checkbox" name="c" value="AP-CSA"> AP-CSA</label>
-      <label><input type="checkbox" name="c" value="Vedic Maths"> Vedic Maths</label>
-      <label><input type="checkbox" name="c" value="Python+ML+AgenticAI (Age: 18 to 60)"> Python+ML+AgenticAI (Age: 18 to 60)</label>
-      <label><input type="checkbox" name="c" value="AWS+DevOps"> AWS+DevOps</label>
-      <label><input type="checkbox" name="c" value="PowerBI"> PowerBI</label>
-      <label><input type="checkbox" name="c" value="Data Science"> Data Science</label>
-      <label><input type="checkbox" name="c" value="Other Courses"> Other Courses</label>
-     </div>
-     <p class="err" id="err">Please select at least one course.</p>
-    </div>
-    <label>Message (Optional)<textarea id="fm" rows="3"></textarea></label>
-    <button class="btn" type="submit">Submit &amp; Chat on WhatsApp</button>
-   </form>
-  </div>
- </div>
-</section>
-
-<!-- 10 LIGHT -->
-<footer class="light">
- <div class="wrap">
-  <div class="cols">
-   <div>
-    <a class="logo" href="#"><b>S16</b> Speed16 AI Academy</a>
-    <div class="social" style="justify-content:flex-start;margin-top:16px">
-     <a class="btn ghost" style="padding:5px 12px" href="https://www.facebook.com/Speed16Academy" title="Facebook">fb</a>
-     <a class="btn ghost" style="padding:5px 12px" href="https://www.instagram.com/Speed16Academy" title="Instagram">in</a>
-     <a class="btn ghost" style="padding:5px 12px" href="https://x.com/speed16academy" title="Twitter/X">𝕏</a>
-     <a class="btn ghost" style="padding:5px 12px" href="https://www.linkedin.com/company/speed16" title="LinkedIn">li</a>
-     <a class="btn ghost" style="padding:5px 12px" href="https://www.youtube.com/speed16academy" title="YouTube">▶</a>
-     <a class="btn ghost" style="padding:5px 12px" href="https://wa.me/919764058654/?text=Hi" title="WhatsApp">wa</a>
-    </div>
-   </div>
-   <div><h4>Live Training</h4><ul>
-    <li><a href="https://www.speed16.com/training">Python + AI</a></li><li><a href="https://www.speed16.com/training">Java</a></li><li><a href="https://www.speed16.com/training">AP-CSP &amp; AP-CSA</a></li><li><a href="https://www.speed16.com/training">Robotics</a></li><li><a href="https://www.speed16.com/training">Vedic Maths</a></li><li><a href="https://www.speed16.com/training">AWS + DevOps</a></li><li><a href="https://www.speed16.com/training">Data Science</a></li><li><a href="https://www.speed16.com/training">PowerBI</a></li></ul></div>
-   <div><h4>Resources</h4><ul>
-    <li><a href="https://www.udemy.com/course/python_speed16/?referralCode=F12D09D7B7D24B50788A">Udemy Python</a></li><li><a href="https://www.udemy.com/course/speedmaths/?referralCode=7852F40112045FBAD598">Udemy Vedic Maths</a></li><li><a href="https://amzn.to/3aL32mq">Python eBook</a></li><li><a href="https://amzn.to/3Duahf9">Vedic Maths eBook</a></li><li><a href="https://portal.speed16.com/s/store">eBooks + video Courses</a></li><li><a href="https://portal.speed16.com/s/authenticate">Access Courses</a></li></ul></div>
-   <div><h4>Company</h4><ul>
-    <li><a href="https://www.speed16.com/policy">Privacy Policy</a></li><li><a href="https://www.speed16.com/policy#tnc">Terms &amp; Conditions</a></li><li><a href="https://www.speed16.com/policy#refund">Refund Policy</a></li></ul></div>
-  </div>
-  <p class="copy">© 2026 <a href="https://www.speed16.com">Speed16 AI Academy</a> (Chaitanya Patil). All Rights Reserved.</p>
- </div>
-</footer>
-
-<a class="float" href="https://wa.me/919764058654/?text=Hi">Book a Free Demo!</a>
+<footer><p><a href="https://www.speed16.com/training">Live Training</a><a href="https://portal.speed16.com/s/store">eBooks + Video Courses</a><a href="https://portal.speed16.com/s/authenticate">Access Courses</a><a href="https://www.speed16.com/policy">Privacy Policy</a><a href="https://www.speed16.com/policy#tnc">Terms &amp; Conditions</a><a href="https://www.speed16.com/policy#refund">Refund Policy</a></p><p>© 2027 Speed16 AI Academy (Chaitanya Patil). All Rights Reserved.</p></footer>
+<a class="btn float" href="https://wa.me/919764058654/?text=Hi">Book a Free Demo!</a>
 
 <script>
-// mobile menu
-const nav=document.getElementById('nav');
-document.getElementById('burger').onclick=()=>nav.classList.toggle('open');
-nav.querySelectorAll('a').forEach(a=>a.onclick=()=>nav.classList.remove('open'));
-// scroll reveal + counters
-const count=el=>{const to=+el.dataset.to,suf=el.dataset.suf||'';let n=0;const step=Math.max(1,Math.ceil(to/60));
- const t=setInterval(()=>{n=Math.min(to,n+step);el.textContent=n+(n===to?suf:'');if(n===to)clearInterval(t)},25)};
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');
- e.target.querySelectorAll('[data-to]').forEach(count);io.unobserve(e.target)}}),{threshold:.15});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-// demo form -> WhatsApp
-document.getElementById('demo').addEventListener('submit',e=>{
- e.preventDefault();
- const c=[...document.querySelectorAll('input[name=c]:checked')].map(x=>x.value);
- const err=document.getElementById('err');
- if(!c.length){err.style.display='block';return}
- err.style.display='none';
- const m=`Hi, I'd like to book a free demo.%0AName: ${encodeURIComponent(fn.value)}%0AWhatsApp: ${encodeURIComponent(fp.value)}%0AEmail: ${encodeURIComponent(fe.value)}%0ACourses: ${encodeURIComponent(c.join(', '))}%0AMessage: ${encodeURIComponent(fm.value)}`;
- window.open('https://wa.me/919764058654/?text='+m,'_blank');
-});
-
-// hero: type the "addition of two numbers" program
-(()=>{const el=document.getElementById('py');
-const src='# Addition of two numbers\na = int(input("Enter first number: "))\nb = int(input("Enter second number: "))\nprint("Sum =", a + b)';
-const out='\n\n>>> Enter first number: 12\n>>> Enter second number: 8\nSum = 20';
-const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-const hl=t=>esc(t).replace(/(#.*)|("[^"\n]*"?)|\b(int|input|print)\b/g,(m,c,st,k)=>c?`<span class="c">${c}</span>`:st?`<span class="s">${st}</span>`:`<span class="k">${k}</span>`);
-const caret='<span class="caret"></span>';
-if(matchMedia('(prefers-reduced-motion:reduce)').matches){el.innerHTML=hl(src)+'<span class="o">'+esc(out)+'</span>';return}
-let i=0,j=0;
-(function type(){
- if(i<=src.length){el.innerHTML=hl(src.slice(0,i))+caret;i++;setTimeout(type,i%7?35:90);return}
- if(j<=out.length){el.innerHTML=hl(src)+'<span class="o">'+esc(out.slice(0,j))+'</span>'+caret;j++;setTimeout(type,j<3?500:28)}
-})();
-})();
+const T="https://www.speed16.com/training";
+const school=[["Python + AI","12 Weeks · 24 Hours",1,"https://www.speed16.com/python-and-ai-for-nri-school-students"],["Java Programming","12 Weeks · 24 Hours"],["AP-CSP","Classes till exams"],["AP-CSA","Classes till exams"],["Robotics","12 Weeks · 24 Hours"],["Vedic Speed Maths","12 Weeks · 24 Hours"]];
+const pro=[["Python + ML + Agentic AI","7 Weeks · 28 Hours",1],["Data Science","20 Weeks"],["AWS + DevOps","12 Weeks · 40 Hours"],["PowerBI","10 Weeks · 30 Hours"]];
+const $=id=>document.getElementById(id);
+for(const [id,list] of [["school",school],["pro",pro]])
+ $(id).innerHTML=list.map(([n,d,hot,u])=>`<div class="card">${hot?'<span class="tag">HOT</span>':''}<h3>${n}</h3><p>⏱ ${d} · Zoom</p><a href="${u||T}">Learn more</a></div>`).join("");
+const names=[...school,...pro].map(c=>c[0]);
+$("sel").innerHTML=[...names,"Other Courses"].map(n=>`<option>${n}</option>`).join("");
+$("mq").textContent="★ Flat 25% off on any course   ".repeat(20);
+$("demo").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
+ location.href="https://wa.me/919764058654/?text="+encodeURIComponent(`Free demo request\nName: ${f.get("n")}\nWhatsApp: ${f.get("w")}\nEmail: ${f.get("e")}\nCourses: ${f.getAll("c").join(", ")}\nMessage: ${f.get("m")}`)};
+addEventListener("scroll",()=>$("bar").style.width=scrollY/(document.body.scrollHeight-innerHeight)*100+"%");
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+if(!calm){
+ let w=0,i=0,del=false;
+ (function type(){const s=names[w];i+=del?-1:1;$("type").textContent=s.slice(0,i)+"|";let t=del?40:90;
+  if(i===s.length){del=true;t=1400}else if(del&&!i){del=false;w=(w+1)%names.length}setTimeout(type,t)})();
+ // counters
+ const io=new IntersectionObserver(es=>es.forEach(({isIntersecting,target:el})=>{if(!isIntersecting)return;io.unobserve(el);let k=0;const step=()=>{k++;el.textContent=Math.round(el.dataset.n*k/60)+(el.dataset.s||"");if(k<60)requestAnimationFrame(step)};step()}));
+ document.querySelectorAll("[data-n]").forEach(el=>io.observe(el));
+ // 3D tilt
+ document.querySelectorAll("div.card").forEach(c=>{c.onmousemove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateX(${-y*8}deg) rotateY(${x*8}deg)`};c.onmouseleave=()=>c.style.transform=""});
+ // neural network background
+ const cv=$("net"),g=cv.getContext("2d");let P=[],m={x:-999,y:-999};
+ const size=()=>{cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;P=Array.from({length:Math.min(80,cv.width/14)},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,a:Math.random()-.5,b:Math.random()-.5}))};
+ size();addEventListener("resize",size);
+ cv.parentElement.onmousemove=e=>{const r=cv.getBoundingClientRect();m={x:e.clientX-r.left,y:e.clientY-r.top}};
+ (function draw(){g.clearRect(0,0,cv.width,cv.height);
+  P.forEach((p,j)=>{p.x+=p.a;p.y+=p.b;if(p.x<0||p.x>cv.width)p.a*=-1;if(p.y<0||p.y>cv.height)p.b*=-1;
+   g.fillStyle="#ffb627";g.fillRect(p.x,p.y,3,3);
+   [...P.slice(j+1),m].forEach(q=>{const d=Math.hypot(p.x-q.x,p.y-q.y);if(d<120){g.strokeStyle=`rgba(255,255,255,${(1-d/120)*.4})`;g.beginPath();g.moveTo(p.x,p.y);g.lineTo(q.x,q.y);g.stroke()}})});
+  requestAnimationFrame(draw)})();
+}
 </script>
 </body>
 </html>
