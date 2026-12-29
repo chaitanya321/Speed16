@@ -6,54 +6,83 @@
 <title>Speed16 AI Academy | Python, AI, Java, Robotics, Vedic Maths, APCSP, APCSA, AWS, DevOps, PowerBI, Data Science</title>
 <meta name="description" content="Speed16 AI Academy: Learn Python, AI, AWS, Java and Robotics with live training by Prof. Chaitanya Patil. 2000+ students, 12+ years experience, NRI and India batches.">
 <style>
-:root{--bg:#1a0f2e;--alt:#24153f;--card:#2e1c4f;--ink:#f6efff;--pink:#ff5d8f;--sky:#5ce1e6;--sun:#ffd166}
+:root{--bg:#f7f9fd;--alt:#e8f0fb;--card:#fff;--ink:#14213d;--pink:#c8102e;--sky:#1d4ed8;--sun:#ffc43d;--navy:#14213d}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:70px;color-scheme:light}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,"Segoe UI",sans-serif;overflow-x:hidden}
 a{color:var(--sky);font-weight:600;text-decoration:none}
 :focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 #bar{position:fixed;top:0;left:0;height:4px;background:linear-gradient(90deg,var(--pink),var(--sun),var(--sky));width:0;z-index:20}
-nav{position:sticky;top:0;z-index:10;background:#1a0f2ee6;backdrop-filter:blur(8px);padding:14px 5%;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
-nav a{color:var(--ink);font-size:.92rem}nav b{margin-right:auto;color:var(--sun);font-size:1.15rem}
+nav{position:sticky;top:0;z-index:10;background:#fffffff2;backdrop-filter:blur(8px);padding:14px 5%;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+nav a{color:var(--ink);font-size:.92rem}nav b{margin-right:auto;color:var(--navy);font-size:1.15rem}
 section,header{padding:64px 5%}
-h1{font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.1;background:linear-gradient(90deg,var(--pink),var(--sun),var(--sky),var(--pink));background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 8s linear infinite}
+h1{font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.1;background:linear-gradient(90deg,var(--navy),var(--sky),var(--pink),var(--navy));background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 8s linear infinite}
 @keyframes flow{to{background-position:300%}}
 h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:24px;line-height:1.25}
-header{position:relative;display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:center;background:radial-gradient(circle at 15% 20%,#ff5d8f44,transparent 45%),radial-gradient(circle at 85% 80%,#5ce1e633,transparent 45%)}
+header{position:relative;display:flex;flex-wrap:wrap;gap:40px;align-items:center;justify-content:center;background:radial-gradient(circle at 15% 20%,#1d4ed826,transparent 45%),radial-gradient(circle at 85% 80%,#c8102e14,transparent 45%)}
 .hero{flex:1 1 320px;max-width:640px}
-#type{color:var(--sun);font-size:1.4rem;min-height:2.3rem;margin:12px 0}
+#type{color:var(--pink);font-size:1.4rem;min-height:2.3rem;margin:12px 0}
 .orbit{position:relative;width:min(360px,86vw);aspect-ratio:1;--r:calc(min(360px,86vw)*.39)}
-.orbit::before,.orbit::after{content:"";position:absolute;inset:11%;border:2px dashed #5ce1e655;border-radius:50%}
+.orbit::before,.orbit::after{content:"";position:absolute;inset:11%;border:2px dashed #1d4ed866;border-radius:50%}
 .orbit::after{inset:30%;border:0;background:conic-gradient(var(--pink),var(--sun),var(--sky),var(--pink));filter:blur(14px);animation:spin 6s linear infinite}
 .orbit b,.orbit i{position:absolute;top:50%;left:50%;translate:-50% -50%;z-index:1;font-style:normal;white-space:nowrap}
 .orbit b{font-size:2.6rem}
 .orbit i{background:var(--card);border:1px solid var(--sky);border-radius:30px;padding:4px 12px;font-weight:700;font-size:.85rem;transform:rotate(var(--a)) translateX(var(--r)) rotate(calc(-1*var(--a)));animation:orbit 24s linear infinite}
 @keyframes orbit{from{transform:rotate(var(--a)) translateX(var(--r)) rotate(calc(-1*var(--a)))}to{transform:rotate(calc(var(--a) + 360deg)) translateX(var(--r)) rotate(calc(-360deg - var(--a)))}}
 @keyframes spin{to{transform:rotate(1turn)}}
-.btn{display:inline-block;background:var(--pink);color:#1a0f2e;padding:12px 24px;border:0;border-radius:12px;font:700 1rem system-ui;margin:8px 4px;cursor:pointer;box-shadow:4px 4px 0 var(--sky);transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--sky)}
-.marquee{overflow:hidden;white-space:nowrap;background:var(--sun);color:#1a0f2e;padding:10px 0;font-weight:700;rotate:-1.5deg;scale:1.03}
+.btn{display:inline-block;background:var(--sky);color:#fff;padding:12px 24px;border:0;border-radius:12px;font:700 1rem system-ui;margin:8px 4px;cursor:pointer;box-shadow:4px 4px 0 var(--sun);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--sun)}
+.marquee{overflow:hidden;white-space:nowrap;background:var(--sun);color:#14213d;padding:10px 0;font-weight:700;rotate:-1.5deg;scale:1.03}
 .marquee div{display:inline-block;animation:slide 25s linear infinite}
 @keyframes slide{to{transform:translateX(-50%)}}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:20px}
-.card{--x:50%;--y:-40%;background:radial-gradient(260px at var(--x) var(--y),#ff5d8f40,transparent 70%),var(--card);border:1px solid #ffffff1f;border-radius:18px;padding:24px;transition:translate .2s,border-color .2s}
+.card{--x:50%;--y:-40%;background:radial-gradient(260px at var(--x) var(--y),#1d4ed81f,transparent 70%),var(--card);border:1px solid #14213d1f;border-radius:18px;padding:24px;transition:translate .2s,border-color .2s}
 .card:hover{translate:0 -6px;border-color:var(--sky)}
 .card a{display:inline-block;margin:8px 12px 0 0}
-.tag{background:var(--sun);color:#1a0f2e;border-radius:20px;padding:2px 10px;font-size:.75rem;font-weight:700}
+.tag{background:var(--sun);color:#14213d;border-radius:20px;padding:2px 10px;font-size:.75rem;font-weight:700}
 .stats{text-align:center}.stats p{border:2px solid var(--sky);border-radius:50% 50% 18px 18px;padding:32px 12px 20px}
-.stats b{display:block;font-size:2.8rem;color:var(--sun)}
+.stats b{display:block;font-size:2.8rem;color:var(--sky)}
 .alt{background:var(--alt)}
-#offer{margin:56px auto;width:min(900px,90%);display:flex;flex-wrap:wrap;padding:0;color:#1a0f2e;background:linear-gradient(120deg,var(--sun),var(--pink));border-radius:24px;filter:drop-shadow(0 0 24px #ff5d8f66)}
-.big{flex:1 1 200px;display:grid;place-content:center;padding:32px;font-size:5rem;font-weight:900;line-height:1;text-align:center;border-right:4px dashed #1a0f2e}
-.claim{flex:2 1 280px;padding:32px}#offer .btn{background:#1a0f2e;color:#fff;box-shadow:4px 4px 0 #fff}
+#offer{margin:56px auto;width:min(900px,90%);display:flex;flex-wrap:wrap;padding:0;color:#fff;background:linear-gradient(120deg,#14213d,#1d4ed8);border-radius:24px;filter:drop-shadow(0 0 24px #1d4ed855)}
+.big{color:var(--sun);flex:1 1 200px;display:grid;place-content:center;padding:32px;font-size:5rem;font-weight:900;line-height:1;text-align:center;border-right:4px dashed #fff}
+.claim{flex:2 1 280px;padding:32px}#offer .btn{background:var(--sun);color:#14213d;box-shadow:4px 4px 0 #fff}
 .confetti{position:fixed;top:-12px;width:9px;height:14px;z-index:30;pointer-events:none;animation:fall 2.8s ease-in forwards}
 @keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
-input,select,textarea{width:100%;padding:12px;margin:6px 0;border:1px solid #8d74b8;border-radius:10px;font:inherit;background:var(--bg);color:var(--ink)}
-footer{background:#10081f;padding:40px 5% 90px}footer a{margin-right:16px;display:inline-block}
+input,select,textarea{width:100%;padding:12px;margin:6px 0;border:1px solid #94a3b8;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+footer{background:var(--navy);color:#fff;padding:40px 5% 90px}footer a{color:var(--sun);margin-right:16px;display:inline-block}
 .float{position:fixed;right:16px;bottom:16px;z-index:15;animation:bob 2s ease-in-out infinite}
 @keyframes bob{50%{translate:0 -8px}}
-@media(max-width:600px){.big{border-right:0;border-bottom:4px dashed #1a0f2e}}
-@media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}h1{color:var(--sun)}}
+@media(max-width:600px){.big{color:var(--sun);border-right:0;border-bottom:4px dashed #fff}}
+@media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}h1{color:var(--navy)}}
+/* layout refresh */
+body{background-image:radial-gradient(#14213d12 1px,transparent 1px);background-size:22px 22px}
+nav a{padding:6px 12px;border-radius:30px;transition:background .2s}nav a:hover{background:#1d4ed81a}
+nav a:last-child{background:var(--navy);color:#fff}
+header{padding-bottom:130px;background:linear-gradient(#1d4ed80d 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,#1d4ed80d 1px,transparent 1px) 0 0/40px 40px,linear-gradient(160deg,#fff,#dbe8ff);border-radius:0 0 48px 48px}
+.stats{margin:-72px auto 32px;width:min(1000px,92%);padding:24px;position:relative;z-index:2;background:#fff;border-radius:24px;box-shadow:0 20px 50px #14213d26}
+.stats h2{font-size:1.2rem;margin-bottom:8px}
+.stats .grid{grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.stats p{border:0;border-radius:16px;background:var(--alt);padding:14px 8px}
+h2{text-align:center}h2::after{content:"";display:block;width:64px;height:5px;margin:10px auto 0;border-radius:5px;background:linear-gradient(90deg,var(--pink) 33%,var(--sun) 33% 66%,var(--sky) 66%)}
+h2+p{text-align:center}#offer h2,.claim p{text-align:left}#offer h2::after{margin-left:0}
+.marquee{rotate:none;scale:1}
+.card{box-shadow:0 8px 24px #14213d12}
+#school .card,#pro .card{display:flex;flex-direction:column;align-items:flex-start;gap:8px;border-top:6px solid var(--c,var(--sky))}
+.grid .card:nth-child(3n+2){--c:var(--pink)}.grid .card:nth-child(3n){--c:var(--sun)}
+.ico{font-size:2rem;width:60px;height:60px;display:grid;place-items:center;border-radius:18px;background:var(--alt)}
+#school .card a,#pro .card a{margin:auto 0 0;border:2px solid var(--sky);border-radius:10px;padding:6px 16px}
+#school .card a:hover,#pro .card a:hover{background:var(--sky);color:#fff}
+.mentor{max-width:560px;margin:auto;text-align:center}
+.mentor::before{content:"CP";display:grid;place-items:center;width:88px;height:88px;margin:0 auto 12px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--sky));color:#fff;font-size:1.8rem;font-weight:800}
+#testimonials .grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 2px 20px}
+#testimonials .card{flex:0 0 min(360px,85%);scroll-snap-align:center;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chips label{cursor:pointer}.chips input{position:absolute;opacity:0;width:1px}
+.chips span{display:block;border:2px solid #94a3b8;border-radius:30px;padding:6px 14px;font-size:.9rem}
+.chips input:checked+span{background:var(--sky);border-color:var(--sky);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--sun)}
+fieldset{border:0}
+@media(max-width:600px){nav{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap}section,header{padding-left:5%;padding-right:5%}}
 </style>
 </head>
 <body>
@@ -68,16 +97,17 @@ footer{background:#10081f;padding:40px 5% 90px}footer a{margin-right:16px;displa
 <p>Interactive Live Online Training and Self Study Materials for School-College Students, IT Aspirants &amp; Working IT Professionals.</p>
 <a class="btn" href="#offer">Get 25% off</a><a class="btn" href="#contact">Book a free demo</a>
 </div><div class="orbit" aria-hidden="true"><b>S16</b><i style="--a:0deg">Python+AI</i><i style="--a:60deg">Agentic AI</i><i style="--a:120deg">Java</i><i style="--a:180deg">Robotics</i><i style="--a:240deg">AP (CSP & CSA)</i><i style="--a:300deg">Vedic Maths</i></div></header>
+<section class="stats"><h2>Our Impact in Numbers</h2><div class="grid">
+<p><b data-n="2000" data-s="+">2000+</b>Happy Students</p><p><b data-n="10">10</b>Live Courses</p><p><b data-n="12" data-s="+">12+</b>Years of Experience</p><p><b data-n="4">4</b>Regions</p></div></section>
 <div class="marquee" aria-hidden="true"><div id="mq"></div></div>
 
 <section id="offer"><div class="big">25%<br>OFF</div>
 <div class="claim"><h2>Flat 25% off on any course</h2><p>Choose any course and claim your discount on WhatsApp.</p>
 <a class="btn" href="https://wa.me/919764058654/?text=Hi%2C%20I%20want%20to%20claim%20the%2025%25%20off%20offer">Claim 25% off</a></div></section>
 
-<section class="stats"><h2>Our Impact in Numbers</h2><div class="grid">
-<p><b data-n="2000" data-s="+">2000+</b>Happy Students</p><p><b data-n="10">10</b>Live Courses</p><p><b data-n="12" data-s="+">12+</b>Years of Experience</p><p><b data-n="4">4</b>Regions</p></div></section>
 
-<section class="alt"><h2>Meet your Mentor</h2><div class="card"><h3>Mr. Chaitanya A. Patil</h3><p>BE, M.Tech, PhD*<br>15+ Years of Experience, Expert Author, AI Expert</p><a href="https://wa.me/919764058654/?text=Hi">WhatsApp +91-97640-58-654</a></div></section>
+
+<section class="alt"><h2>Meet your Mentor</h2><div class="card mentor"><h3>Mr. Chaitanya A. Patil</h3><p>BE, M.Tech, PhD*<br>15+ Years of Experience, Expert Author, AI Expert</p><a href="https://wa.me/919764058654/?text=Hi">WhatsApp +91-97640-58-654</a></div></section>
 
 <section id="courses-nri"><h2>Training for School/College Students</h2><div class="grid" id="school"></div></section>
 <section class="alt"><h2>Training for IT Aspirants &amp; Working IT Professionals</h2><p style="margin:-12px 0 24px">Industry-grade programs to build a resume-ready portfolio and boost your tech career.</p><div class="grid" id="pro"></div></section>
@@ -102,7 +132,8 @@ footer{background:#10081f;padding:40px 5% 90px}footer a{margin-right:16px;displa
 <div class="card"><h3>Mr. Chaitanya A. Patil</h3><p>Author, Trainer &amp; Director, Speed16 AI Academy. Available for queries, demo bookings and enrollments.</p><p><a href="tel:+919764058654">Call +91-97640-58-654</a><br><a href="https://wa.me/919764058654/?text=Hi">WhatsApp chat</a><br><a href="mailto:info@speed16.com">info@speed16.com</a><br><a href="https://www.speed16.com">www.speed16.com</a></p></div>
 <form class="card" id="demo"><h3>Book a Free Demo</h3>
 <input name="n" placeholder="Your name" aria-label="Your name" required><input name="w" type="tel" placeholder="WhatsApp number" aria-label="WhatsApp number" required><input name="e" type="email" placeholder="Email address" aria-label="Email address" required>
-<label>Interested courses (hold Ctrl or Cmd for several)<select name="c" id="sel" multiple size="6" required></select></label>
+<fieldset><legend>Interested courses</legend><div class="chips" id="sel"></div></fieldset>
+
 <textarea name="m" placeholder="Message (optional)" aria-label="Message"></textarea><button class="btn">Submit &amp; chat on WhatsApp</button></form></div></section>
 
 <footer><p><a href="https://www.speed16.com/policy">Privacy Policy</a><a href="https://www.speed16.com/policy#tnc">Terms &amp; Conditions</a><a href="https://www.speed16.com/policy#refund">Refund Policy</a></p><p>© 2027 Speed16 AI Academy (Chaitanya Patil). All Rights Reserved.</p></footer>
@@ -112,14 +143,17 @@ footer{background:#10081f;padding:40px 5% 90px}footer a{margin-right:16px;displa
 const T="https://www.speed16.com/training";
 const school=[["Python + AI","12 Weeks · 24 Hours",1,"https://www.speed16.com/python-and-ai-for-nri-school-students"],["Java Programming","12 Weeks · 24 Hours"],["AP-CSP","Classes till exams"],["AP-CSA","Classes till exams"],["Robotics","12 Weeks · 24 Hours"],["Vedic Speed Maths","12 Weeks · 24 Hours"]];
 const pro=[["Python + ML + Agentic AI","7 Weeks · 28 Hours",1],["Data Science","20 Weeks"],["AWS + DevOps","12 Weeks · 40 Hours"],["PowerBI","10 Weeks · 30 Hours"]];
+const icons={"Python + AI":"🐍","Java Programming":"☕","AP-CSP":"💻","AP-CSA":"🧩","Robotics":"🤖","Vedic Speed Maths":"🧮","Python + ML + Agentic AI":"🧠","Data Science":"📊","AWS + DevOps":"☁️","PowerBI":"📈"};
 const $=id=>document.getElementById(id);
 for(const [id,list] of [["school",school],["pro",pro]])
- $(id).innerHTML=list.map(([n,d,hot,u])=>`<div class="card">${hot?'<span class="tag">HOT</span>':''}<h3>${n}</h3><p>⏱ ${d} · Zoom</p><a href="${u||T}">Learn more</a></div>`).join("");
+ $(id).innerHTML=list.map(([n,d,hot,u])=>`<div class="card"><span class="ico" aria-hidden="true">${icons[n]}</span>${hot?'<span class="tag">HOT</span>':''}<h3>${n}</h3><p>⏱ ${d} · Zoom</p><a href="${u||T}">Learn more</a></div>`).join("");
 const names=[...school,...pro].map(c=>c[0]);
-$("sel").innerHTML=[...names,"Other Courses"].map(n=>`<option>${n}</option>`).join("");
+$("sel").innerHTML=[...names,"Other Courses"].map(n=>`<label><input type="checkbox" name="c" value="${n}"><span>${n}</span></label>`).join("");
 $("mq").textContent="★ Flat 25% off on any course   ".repeat(20);
-$("demo").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
+$("demo").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),first=$("sel").querySelector("input");
+ if(!f.has("c")){first.setCustomValidity("Please choose at least one course");first.reportValidity();return}
  location.href="https://wa.me/919764058654/?text="+encodeURIComponent(`Free demo request\nName: ${f.get("n")}\nWhatsApp: ${f.get("w")}\nEmail: ${f.get("e")}\nCourses: ${f.getAll("c").join(", ")}\nMessage: ${f.get("m")}`)};
+$("sel").onchange=()=>$("sel").querySelector("input").setCustomValidity("");
 addEventListener("scroll",()=>$("bar").style.width=scrollY/(document.body.scrollHeight-innerHeight)*100+"%");
 const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
 if(!calm){
@@ -129,11 +163,14 @@ if(!calm){
  // counters
  const io=new IntersectionObserver(es=>es.forEach(({isIntersecting,target:el})=>{if(!isIntersecting)return;io.unobserve(el);let k=0;const step=()=>{k++;el.textContent=Math.round(el.dataset.n*k/60)+(el.dataset.s||"");if(k<60)requestAnimationFrame(step)};step()}));
  document.querySelectorAll("[data-n]").forEach(el=>io.observe(el));
+ // fade sections in on scroll
+ const show=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){show.unobserve(e.target);e.target.animate([{opacity:0,transform:"translateY(30px)"},{opacity:1,transform:"none"}],{duration:600,easing:"ease-out"})}}),{threshold:.15});
+ document.querySelectorAll(".card").forEach(c=>show.observe(c));
  // spotlight follows the cursor
  document.querySelectorAll("div.card,form.card").forEach(c=>c.onpointermove=e=>{const r=c.getBoundingClientRect();c.style.setProperty("--x",e.clientX-r.left+"px");c.style.setProperty("--y",e.clientY-r.top+"px")});
  // confetti when the offer comes into view
  const party=new IntersectionObserver(([e])=>{if(!e.isIntersecting)return;party.disconnect();
-  for(let n=0;n<90;n++){const d=document.createElement("span");d.className="confetti";d.style.cssText=`left:${Math.random()*100}vw;background:${["#ff5d8f","#5ce1e6","#ffd166","#fff"][n%4]};animation-delay:${Math.random()}s`;document.body.append(d);d.onanimationend=()=>d.remove()}},{threshold:.6});
+  for(let n=0;n<90;n++){const d=document.createElement("span");d.className="confetti";d.style.cssText=`left:${Math.random()*100}vw;background:${["#c8102e","#1d4ed8","#ffc43d","#14213d"][n%4]};animation-delay:${Math.random()}s`;document.body.append(d);d.onanimationend=()=>d.remove()}},{threshold:.6});
  party.observe($("offer"));
 }
 </script>
