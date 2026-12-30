@@ -21,14 +21,82 @@ form{padding:24px}input,select{width:100%;padding:11px;border:1px solid var(--li
 #fees{text-align:center}#fees>*{max-width:460px;margin:0 auto;border:2px solid var(--sun);padding:16px 20px}#fees h2{border-radius:14px 14px 0 0;border-bottom:0}#fees .price{font-size:3.5rem;color:var(--sun);border-radius:0;border-block:0}#fees p{border-radius:0 0 14px 14px;border-top:0}
 footer{border-top:1px solid var(--line);padding:32px 20px;text-align:center}
 .wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:9;display:flex;align-items:center;gap:8px;background:#25d366;color:#06251a;font-weight:700;padding:14px 20px;border-radius:40px;text-decoration:none;box-shadow:0 6px 24px #000a}
+.s16>*{max-width:960px;margin-left:auto;margin-right:auto}.s16 h3{margin:0 auto 4px;line-height:1.35;color:var(--sun)}.s16 p{margin-top:0}
+.s16-steps{list-style:none;padding:0;margin-top:28px;margin-bottom:28px;counter-reset:s}
+.s16-steps li{counter-increment:s;position:relative;padding:0 0 22px 56px;background:none;border:0;border-radius:0}
+.s16-steps li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--blue);color:var(--bg);display:grid;place-items:center;font-size:1rem;font-weight:700}
+.s16-steps li:not(:last-child)::after{content:"";position:absolute;left:17px;top:40px;bottom:4px;width:2px;background:var(--line)}
+.s16-philosophy{border-top:2px solid var(--line);padding-top:20px}
+.s16-git{background:var(--card);border:2px solid var(--sun);border-radius:16px;padding:32px 24px;margin-bottom:24px}
+.s16-git h3{font:700 1.6rem/1.25 'Sora',system-ui,sans-serif;margin-bottom:12px}
+.s16-flow{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}.s16-flow li{border:1px solid var(--blue);border-radius:6px;padding:6px 12px}
+.s16-git .btn{margin-left:0}
+.s16-four{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.s16-four div{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:14px;padding:18px}
 </style></head><body>
 <header><p><b>Speed16 AI Academy</b></p><h1>Learn Python + AI from Scratch</h1>
 <p>Live online classes for NRI school and college students, age 10–18, in the USA, Canada and Europe.</p>
-<a class="btn" href="#trial">Book FREE Trial</a><a class="btn" href="https://chat.whatsapp.com/DwoXxY4hyRs4DPqVKjo7bg">Join WhatsApp Group</a></header>
+<a class="btn" href="#trial">Book a FREE Trial</a></header>
 <section id="course"><h2>Python + AI Complete Course</h2><div class="grid">
-<ul><li>12 weeks, 24 hours</li><li>Live, interactive classes on Zoom</li><li>No prior coding needed</li><li>Doubt solving after each class</li><li>Timings to suit your timezone</li></ul>
-<ul><li>Session recordings, eBook, video course and notes</li><li>150+ practical assignments</li><li>10+ Python and 10+ AI projects</li><li>Certificate and project portfolio</li><li>Motivational stories and life lessons</li></ul></div></section>
+<ul><li>12 weeks, 24 hours</li><li>Live, interactive classes on Zoom</li><li>No prior coding experience needed</li><li>Doubt solving after each class</li><li>Timings to suit your timezone</li></ul>
+<ul><li>FREE Session recordings, eBook, video course and notes</li><li>150+ practical assignments</li><li>10+ Python and 10+ AI projects</li><li>Certificate and project portfolio</li><li>Motivational stories and life lessons</li></ul></div></section>
+<section class="s16" id="how-it-works">
+  <h2>How it works at Speed16 AI Academy</h2>
+  <p><strong>Your journey from AI beginner to confident AI creator.</strong><br>Learn, practice, build, showcase and grow with our Python + AI course.</p>
+
+  <ol class="s16-steps">
+    <li><h3>Connect with us on WhatsApp and Book your free demo session</h3><p><a href="https://wa.me/919764058654?text=Hi%20Mr.%20Chaitanya%20A.%20Patil%20%28Speed16%20AI%20Academy%29%21%0A%0AI%27m%20interested%20in%20your%20Python%20%2B%20AI%20Course%20and%20would%20like%20to%20book%20a%20FREE%20demo%20class%20to%20experience%20your%20interactive%20teaching%20methodology.%0A%0ACould%20you%20please%20share%20the%20available%20demo%20slots%20and%20booking%20details%3F%0A%0AThank%20you%21">Whatsapp us on +91-97640-58654</a>.</p></li>
+    <li><h3>Experience before you decide</h3><p>Attend the demo and see how we teach.</p></li>
+    <li><h3>Make your decision</h3><p>Like what you experienced? Pay the one-time course fee and confirm your admission. Not satisfied? You are free to stop here. There is no obligation to enrol after the demo.</p></li>
+    <li><h3>Get ready for your learning journey</h3><p>Receive access to your online classroom, learning resources, study materials, class schedule and instructions.</p></li>
+    <li><h3>Attend classes with full focus</h3><p>Join each live class ready to take part.</p></li>
+    <li><h3>Don’t just listen: code along!</h3><p>This is one of our most important learning principles. Open your computer, write code, run programs, experiment, make mistakes and learn by doing. Your instructor guides you step by step, from the basics to advanced implementations.</p></li>
+    <li><h3>Practice regularly</h3><p>Consistent practice makes you an exceptional programmer.</p></li>
+    <li><h3>Complete unit-wise assignments and assessments</h3><p>After every unit, work on coding assignments, concept quizzes, programming exercises, tests and problem-solving challenges. These show what you understand and where to improve.</p></li>
+    <li><h3>Never hesitate to ask questions</h3><p>Stuck on an error or a concept? Ask your instructor. We encourage curiosity, discussion and experimentation.</p></li>
+    <li><h3>Complete hands-on projects</h3><p>Build working Python and AI applications that demonstrate your technical skills and creativity.</p></li>
+    <li><h3>Revisit learning materials (if required))</h3><p>Return to difficult concepts whenever you need to and learn at your own pace beyond the live classroom.</p></li>
+    <li><h3>Receive and apply instructor feedback</h3><p>Feedback is an opportunity to become better.</p></li>
+    <li><h3>Complete all course requirements</h3><p>Finish the modules, assignments, assessments, practical exercises and projects, and show your understanding through practical work.</p></li>
+    <li><h3>Build your GitHub portfolio (our new initiative)</h3><p>Don’t let your hard work stay on your computer. Upload your projects and source code to GitHub, organise your repositories and write meaningful project descriptions. Give the world a chance to see what you can create.</p></li>
+    <li><h3>Showcase your achievements</h3><p>Share your journey and projects on GitHub, LinkedIn, Instagram or Facebook, with parental permission and within each platform’s age rules.</p></li>
+    <li><h3>Earn your course completion certificate</h3><p>Meet the completion requirements to receive your Speed16 AI Academy certificate, recognising your dedication and hard work.</p></li>
+    <li><h3>Keep learning and building</h3><p>Explore new technologies, build applications, join coding challenges and grow your portfolio.</p></li>
+    <li><h3>Become a Speed16 Ambassador</h3><p>Enjoyed learning with us? Encourage friends, classmates and family to discover Python and AI with Chaitanya Patil Sir.</p></li>
+  </ol>
+
+  <div class="s16-philosophy">
+    <h3>Our learning philosophy</h3>
+    <p><strong>We don’t just teach you to code. We help you learn to think, create, build and innovate.</strong></p>
+    <p>Learn → Practice → Experiment → Build → Improve → Showcase → Innovate</p>
+    <p>Your curiosity is the starting point. Your creativity is the destination. Let’s build the future with AI!</p>
+  </div>
+</section>
 <section id="syllabus"><h2>Syllabus</h2><ol class="grid"><li><b>Introduction to Python</b><br>Setup, variables, input/output, first programs, comments</li><li><b>Data Types</b><br>Numbers, strings, list, tuple, set, dictionary, range, boolean, None</li><li><b>Operators</b><br>Arithmetic, relational, assignment, logical, identity, membership, walrus</li><li><b>Decision Making</b><br>if, else, elif, match case, nesting</li><li><b>Loops</b><br>while, for, break, continue, else, nesting</li><li><b>Functions</b><br>Definitions, parameters, return values, scope</li><li><b>GUI with Streamlit</b><br>Apps with buttons and forms</li><li><b>Python Projects</b><br>Mini projects using all Python concepts</li><li><b>World of AI</b><br>Types of AI, ML, DL, GenAI, LLM, Agentic AI, algorithms, applications</li><li><b>Prompt Engineering</b><br>Effective prompts with ChatGPT and modern LLMs</li><li><b>Machine Learning Basics</b><br>Supervised learning, datasets, predictions, NumPy, pandas, Matplotlib</li><li><b>AI Projects</b><br>Chatbots, classifiers and more</li></ol></section>
+<section class="s16" id="why-speed16">
+  <h2>More than a certificate: skills your child can show</h2>
+  <p>Five things that make the learning practical.</p>
+
+  <div class="s16-git">
+    <h3>GitHub portfolio: see what your child has built</h3>
+    <p>A certificate says a course was completed. A portfolio shows the work itself. Students graduate with practical projects they can showcase publicly, with source code and descriptions that demonstrate what they have learned.</p>
+    <ul class="s16-flow">
+      <li>Build Python and AI projects</li>
+      <li>Upload the source code</li>
+      <li>Describe each project</li>
+      <li>Share it with pride</li>
+    </ul>
+    <p><small>GitHub accounts require age 13 or above. Younger students can save their projects privately and publish them when they are old enough.</small></p>
+    <a class="btn" href="#trial">Book a free trial class</a>
+  </div>
+
+  <div class="s16-four">
+    <div><h3>Learn by doing</h3><p>Students write and run code during live classes rather than passively watching lectures.</p></div>
+    <div><h3>Continuous instructor support</h3><p>Guidance throughout assignments, coding exercises and projects.</p></div>
+    <div><h3>Unit-wise evaluation</h3><p>Regular quizzes, assignments and tests measure learning progress.</p></div>
+    <div><h3>Learn beyond the classroom</h3><p>Recorded sessions and study materials support revision and independent practice.</p></div>
+  </div>
+</section>
 <section><h2>Your instructor</h2><p><b>Mr. Chaitanya A. Patil</b>, BE, MTech, PhD*<br>Author, Trainer and Director, Speed16 AI Academy</p>
 <p>15+ years teaching Python, AI and Computer Science, with 500+ students trained across India, USA, Canada and Europe.</p>
 <a href="https://drive.google.com/file/d/1pWDAF8T5lY_UkA2B__5AoAeBTkEWQGAm/view?usp=sharing">View instructor profile</a></section>
